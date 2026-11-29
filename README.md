@@ -126,3 +126,13 @@ See the [CONTRIBUTING.md](CONTRIBUTING.md) file for how to help out.
 
 ## License
 Stetho is MIT-licensed. See LICENSE file for more details.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：facebook/stetho（已归档，末次提交 2024-10）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存定位：架构深读素材；按「已定格上游」口径研究
