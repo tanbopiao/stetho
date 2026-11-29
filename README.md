@@ -136,3 +136,5 @@ Stetho is MIT-licensed. See LICENSE file for more details.
 - 上游：facebook/stetho（已归档，末次提交 2024-10）
 - 许可：MIT（归外，可按许可对外服务）
 - 保存定位：架构深读素材；按「已定格上游」口径研究
+- 保存价值：Android 调试桥样本：Chrome DevTools 协议的移动端移植
+- 利用方案：深读（调试协议设计）；考题已提炼
